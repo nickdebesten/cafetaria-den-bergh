@@ -1,0 +1,2377 @@
+{
+  "disclaimer": "* aan deze prijzen kunnen geen rechten worden ontleend. Prijzen in de Cafetaria zijn leidend.",
+  "categories": [
+    {
+      "id": "friet",
+      "title": "Friet",
+      "subtitle": "",
+      "image": "",
+      "nav": "Friet",
+      "sections": [
+        {
+          "title": "Friet",
+          "wide": false,
+          "rows": [
+            {
+              "items": [
+                {
+                  "name": "Friet zonder Middel",
+                  "price": 3
+                },
+                {
+                  "name": "Friet zonder Groot",
+                  "price": 3.7
+                }
+              ]
+            },
+            {
+              "items": [
+                {
+                  "name": "Friet met Middel",
+                  "price": 3.7
+                },
+                {
+                  "name": "Friet met Groot",
+                  "price": 4.8
+                }
+              ]
+            },
+            {
+              "items": [
+                {
+                  "name": "Friet curry Middel",
+                  "price": 3.9
+                },
+                {
+                  "name": "Friet curry Groot",
+                  "price": 4.8
+                }
+              ]
+            },
+            {
+              "items": [
+                {
+                  "name": "Friet curry mayo Middel",
+                  "price": 4.1
+                },
+                {
+                  "name": "Friet curry mayo Groot",
+                  "price": 5
+                }
+              ]
+            },
+            {
+              "items": [
+                {
+                  "name": "Friet speciaal Middel",
+                  "price": 4.2
+                },
+                {
+                  "name": "Friet speciaal Groot",
+                  "price": 5.1
+                }
+              ]
+            },
+            {
+              "items": [
+                {
+                  "name": "Friet tomaten ketchup Middel",
+                  "price": 3.9
+                },
+                {
+                  "name": "Friet tomaten ketchup Groot",
+                  "price": 4.9
+                }
+              ]
+            },
+            {
+              "items": [
+                {
+                  "name": "Friet oorlog Middel",
+                  "price": 5
+                },
+                {
+                  "name": "Friet oorlog Groot",
+                  "price": 5.8
+                }
+              ],
+              "description": "Met mayo, curry, satesaus en uitjes"
+            },
+            {
+              "items": [
+                {
+                  "name": "Friet satesaus Middel",
+                  "price": 4.2
+                },
+                {
+                  "name": "Friet satesaus Groot",
+                  "price": 6.3
+                }
+              ]
+            },
+            {
+              "items": [
+                {
+                  "name": "Friet stoofvlees Middel",
+                  "price": 5.2
+                },
+                {
+                  "name": "Friet stoofvlees Groot",
+                  "price": 6.3
+                }
+              ],
+              "description": "Uit eigen keuken"
+            },
+            {
+              "items": [
+                {
+                  "name": "Friet joppie Middel",
+                  "price": 4
+                },
+                {
+                  "name": "Friet joppie Groot",
+                  "price": 4.9
+                }
+              ]
+            },
+            {
+              "items": [
+                {
+                  "name": "Friet picalili Middel",
+                  "price": 4
+                },
+                {
+                  "name": "Friet picalili Groot",
+                  "price": 4.9
+                }
+              ]
+            },
+            {
+              "items": [
+                {
+                  "name": "Friet tartaar Middel",
+                  "price": 4
+                },
+                {
+                  "name": "Friet tartaar Groot",
+                  "price": 4.9
+                }
+              ]
+            },
+            {
+              "items": [
+                {
+                  "name": "Friet mix Middel",
+                  "price": 4.2
+                },
+                {
+                  "name": "Friet mix Groot",
+                  "price": 5.1
+                }
+              ],
+              "description": "Komkommer met satesaus"
+            },
+            {
+              "items": [
+                {
+                  "name": "Friet juinsaus Middel",
+                  "price": 4.2
+                },
+                {
+                  "name": "Friet juinsaus Groot",
+                  "price": 5.1
+                }
+              ],
+              "description": "Ui met satesaus"
+            }
+          ]
+        },
+        {
+          "title": "Gezinszakken",
+          "wide": false,
+          "rows": [
+            {
+              "items": [
+                {
+                  "name": "Gezinszak",
+                  "price": 4.5
+                }
+              ],
+              "description": "Genoeg voor 2 personen."
+            },
+            {
+              "items": [
+                {
+                  "name": "Gezinszak",
+                  "price": 6.5
+                }
+              ],
+              "description": "Genoeg voor 3 personen."
+            },
+            {
+              "items": [
+                {
+                  "name": "Gezinszak",
+                  "price": 7.5
+                }
+              ],
+              "description": "Genoeg voor 4 personen."
+            },
+            {
+              "items": [
+                {
+                  "name": "Gezinszak",
+                  "price": 9.5
+                }
+              ],
+              "description": "Genoeg voor 5 personen."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "snacks",
+      "title": "Snacks",
+      "subtitle": "Ruime keuze uit onze heerlijke snacks!",
+      "image": "img/kipfingers.jpg",
+      "nav": "Snacks",
+      "sections": [
+        {
+          "title": "Snacks",
+          "wide": false,
+          "rows": [
+            {
+              "items": [
+                {
+                  "name": "Frikandel",
+                  "price": 2.3
+                },
+                {
+                  "name": "Frikandel speciaal",
+                  "price": 3.1
+                }
+              ]
+            },
+            {
+              "items": [
+                {
+                  "name": "Frikandel XXL",
+                  "price": 4.5
+                },
+                {
+                  "name": "Frikandel XXL speciaal",
+                  "price": 5.6
+                }
+              ]
+            },
+            {
+              "items": [
+                {
+                  "name": "Grove frikandel",
+                  "price": 2.6
+                },
+                {
+                  "name": "Viandel",
+                  "price": 2.6
+                }
+              ]
+            },
+            {
+              "items": [
+                {
+                  "name": "Loempidel",
+                  "price": 3
+                },
+                {
+                  "name": "Vega Loempidel",
+                  "price": 3.1
+                }
+              ]
+            },
+            {
+              "items": [
+                {
+                  "name": "Vega frikandel",
+                  "price": 3
+                },
+                {
+                  "name": "Vega frikandel speciaal",
+                  "price": 3.4
+                }
+              ]
+            },
+            {
+              "items": [
+                {
+                  "name": "Gehakstaaf / Pikanto",
+                  "price": 2.7
+                },
+                {
+                  "name": "Mexicano",
+                  "price": 3.2
+                }
+              ]
+            },
+            {
+              "items": [
+                {
+                  "name": "Kroket",
+                  "price": 2.3
+                },
+                {
+                  "name": "Goulash kroket",
+                  "price": 2.9
+                },
+                {
+                  "name": "Groente kroket",
+                  "price": 2.6
+                }
+              ]
+            },
+            {
+              "items": [
+                {
+                  "name": "kaaskroket",
+                  "price": 2.7
+                },
+                {
+                  "name": "Kalfvlees kroket",
+                  "price": 2.8
+                }
+              ]
+            },
+            {
+              "items": [
+                {
+                  "name": "Kwekkeboom kroket",
+                  "price": 3
+                },
+                {
+                  "name": "Sate kroket",
+                  "price": 2.9
+                }
+              ]
+            },
+            {
+              "items": [
+                {
+                  "name": "Chicken wings",
+                  "price": 4.3
+                },
+                {
+                  "name": "Chickenbucket",
+                  "price": 18.5
+                }
+              ],
+              "description": "8 Kipnuggets, 8 Fried chicken hotwings en 4 NewYork chickenstrips"
+            },
+            {
+              "items": [
+                {
+                  "name": "Fried chicken hotwings",
+                  "price": 5.2
+                },
+                {
+                  "name": "Halve haan",
+                  "price": 6.8
+                }
+              ],
+              "description": "5 stuks"
+            },
+            {
+              "items": [
+                {
+                  "name": "Kipknots",
+                  "price": 1.85
+                },
+                {
+                  "name": "Kipkorn",
+                  "price": 2.8
+                }
+              ]
+            },
+            {
+              "items": [
+                {
+                  "name": "Kipfingers",
+                  "price": 3.7
+                },
+                {
+                  "name": "Kipnuggets",
+                  "price": 3.7
+                }
+              ],
+              "description": "6 stuks"
+            },
+            {
+              "items": [
+                {
+                  "name": "Kipschnitzel",
+                  "price": 5.5
+                },
+                {
+                  "name": "NewYork chickenstrips",
+                  "price": 6.5
+                }
+              ],
+              "description": "5 stuks"
+            },
+            {
+              "items": [
+                {
+                  "name": "Ardennen-stick",
+                  "price": 4
+                },
+                {
+                  "name": "Belgische sate",
+                  "price": 4
+                }
+              ]
+            },
+            {
+              "items": [
+                {
+                  "name": "Berenklauw",
+                  "price": 3.6
+                },
+                {
+                  "name": "Grizzly",
+                  "price": 3.9
+                }
+              ]
+            },
+            {
+              "items": [
+                {
+                  "name": "Kip sate",
+                  "price": 6
+                },
+                {
+                  "name": "Sitostick",
+                  "price": 3.5
+                }
+              ]
+            },
+            {
+              "items": [
+                {
+                  "name": "Sjaslick",
+                  "price": 3.8
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "",
+          "wide": false,
+          "rows": [
+            {
+              "items": [
+                {
+                  "name": "Hamkaassoufle",
+                  "price": 2.8
+                },
+                {
+                  "name": "Kaassoufle",
+                  "price": 2.5
+                }
+              ]
+            },
+            {
+              "items": [
+                {
+                  "name": "Kaastengels",
+                  "price": 4.5
+                },
+                {
+                  "name": "Onion rings 8 stuks",
+                  "price": 4
+                }
+              ]
+            },
+            {
+              "items": [
+                {
+                  "name": "Loempia",
+                  "price": 4.8
+                },
+                {
+                  "name": "Loempia speciaal",
+                  "price": 6.1
+                }
+              ],
+              "description": "Met satesaus en een ei"
+            },
+            {
+              "items": [
+                {
+                  "name": "Mini loempia",
+                  "price": 2.4
+                },
+                {
+                  "name": "Soufflesse",
+                  "price": 2.8
+                }
+              ],
+              "description": "5 stuks"
+            },
+            {
+              "items": [
+                {
+                  "name": "Vegetarische loempia",
+                  "price": 4.8
+                },
+                {
+                  "name": "Vietnamese loempia",
+                  "price": 1.7
+                }
+              ]
+            },
+            {
+              "items": [
+                {
+                  "name": "Bami hap",
+                  "price": 2.7
+                },
+                {
+                  "name": "Bami oriental",
+                  "price": 2.8
+                }
+              ]
+            },
+            {
+              "items": [
+                {
+                  "name": "Nasi hap",
+                  "price": 2.8
+                },
+                {
+                  "name": "Saterol",
+                  "price": 3
+                }
+              ]
+            },
+            {
+              "items": [
+                {
+                  "name": "Shoamarol",
+                  "price": 3.4
+                },
+                {
+                  "name": "Smulrol",
+                  "price": 3.4
+                }
+              ]
+            },
+            {
+              "items": [
+                {
+                  "name": "Bitterballen",
+                  "price": 2.6
+                },
+                {
+                  "name": "Boerenballetjes",
+                  "price": 0.7
+                }
+              ],
+              "description": "Prijs is per stuk"
+            },
+            {
+              "items": [
+                {
+                  "name": "Braadworst",
+                  "price": 2.6
+                },
+                {
+                  "name": "knakworst",
+                  "price": 2
+                }
+              ]
+            },
+            {
+              "items": [
+                {
+                  "name": "Gehaktbal uit jus",
+                  "price": 3.8
+                },
+                {
+                  "name": "Gehaktbal uit vet",
+                  "price": 3.6
+                }
+              ]
+            },
+            {
+              "items": [
+                {
+                  "name": "Mini snacks",
+                  "price": 4.1
+                },
+                {
+                  "name": "Schaal mini snacks 50 stuks",
+                  "price": 29.5
+                }
+              ]
+            },
+            {
+              "items": [
+                {
+                  "name": "Mozzarella sticks",
+                  "price": 3.9
+                },
+                {
+                  "name": "Twijfelaar",
+                  "price": 5.1
+                }
+              ]
+            },
+            {
+              "items": [
+                {
+                  "name": "Vlammetjes",
+                  "price": 4.4
+                },
+                {
+                  "name": "Vuurvreter",
+                  "price": 3.2
+                }
+              ],
+              "description": "6 stuks"
+            },
+            {
+              "items": [
+                {
+                  "name": "Vlampijp",
+                  "price": 3.7
+                }
+              ]
+            },
+            {
+              "items": [
+                {
+                  "name": "Zeestick",
+                  "price": 3.5
+                },
+                {
+                  "name": "cheese nuggets 6 stuks",
+                  "price": 3.9
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "burgers",
+      "title": "Broodjes en burgers",
+      "subtitle": "Nog meer keuze uit onze heerlijke broodjes en burgers",
+      "image": "img/bacon boss.jpg",
+      "nav": "Burgers",
+      "sections": [
+        {
+          "title": "Burgers",
+          "wide": false,
+          "rows": [
+            {
+              "items": [
+                {
+                  "name": "Bacon boss",
+                  "price": 8.7
+                }
+              ],
+              "description": "Crusty burger buns, twee beef burgers van 100 gram, cheddar cheese, sweet en sour augurk, tomaten, truffel mayonaise, bacon, rode uienringen en sla"
+            },
+            {
+              "items": [
+                {
+                  "name": "Cheese burger",
+                  "price": 5.3
+                },
+                {
+                  "name": "Chick and cheese burger",
+                  "price": 5.4
+                }
+              ],
+              "description": "Hamburger broodje, kipburger, rode uienringen, tomaten, sla, cheddar cheese en truffel mayonaise"
+            },
+            {
+              "items": [
+                {
+                  "name": "Dubbel cheeseburger",
+                  "price": 6.4
+                },
+                {
+                  "name": "Fishburger",
+                  "price": 5.6
+                }
+              ],
+              "description": "Hamburger broodje, witvisburger van 100 gram, cheddar cheese, sla, komkommer, tomaten en knoflook saus"
+            },
+            {
+              "items": [
+                {
+                  "name": "Giant Chicago",
+                  "price": 5.4
+                },
+                {
+                  "name": "Hamburger hawai",
+                  "price": 5.1
+                }
+              ],
+              "description": "Hamburger broodje, beef burger van 100 gram, sla, komkommer, tomaten, ananas en speciaal saus"
+            },
+            {
+              "items": [
+                {
+                  "name": "Hamburger menu",
+                  "price": 10
+                },
+                {
+                  "name": "Hamburger Mexicano",
+                  "price": 5.3
+                }
+              ],
+              "description": "Hamburger broodje, mexicano, sla, komkommer, tomaten, rode uienringen en hamburger saus"
+            },
+            {
+              "items": [
+                {
+                  "name": "Hamburger naturel",
+                  "price": 4
+                },
+                {
+                  "name": "Hamburger speciaal",
+                  "price": 5
+                }
+              ],
+              "description": "Hamburger broodje, beef burger van 100 gram, sla, komkommer, tomaten en speciaal saus"
+            },
+            {
+              "items": [
+                {
+                  "name": "Hamburger super",
+                  "price": 5.5
+                },
+                {
+                  "name": "Hamburger + red bull",
+                  "price": 7.5
+                }
+              ],
+              "description": "Hamburger broodje, beef burger van 100 gram, sla, komkommer, tomaten, gebakken eitje en speciaal saus"
+            },
+            {
+              "items": [
+                {
+                  "name": "Kipburger",
+                  "price": 4.9
+                },
+                {
+                  "name": "Hamburger alleen vlees",
+                  "price": 3
+                }
+              ],
+              "description": "Hamburger broodje, kipburger, sla, komkommer, tomaten en speciaal saus"
+            }
+          ]
+        },
+        {
+          "title": "Broodjes",
+          "wide": false,
+          "rows": [
+            {
+              "items": [
+                {
+                  "name": "Broodje Frikandel",
+                  "price": 2.75
+                },
+                {
+                  "name": "Broodje Frikandel speciaal",
+                  "price": 2.95
+                }
+              ]
+            },
+            {
+              "items": [
+                {
+                  "name": "Broodje gezond",
+                  "price": 3.9
+                },
+                {
+                  "name": "Broodje gezond speciaal",
+                  "price": 4.4
+                }
+              ]
+            },
+            {
+              "items": [
+                {
+                  "name": "Broodje goulash kroket",
+                  "price": 2.9
+                },
+                {
+                  "name": "Broodje kalfkroket",
+                  "price": 2.9
+                }
+              ]
+            },
+            {
+              "items": [
+                {
+                  "name": "Broodje ei",
+                  "price": 2.4
+                },
+                {
+                  "name": "Broodje hete kip",
+                  "price": 4.85
+                }
+              ]
+            },
+            {
+              "items": [
+                {
+                  "name": "Broodje Kaassoufle",
+                  "price": 2.7
+                },
+                {
+                  "name": "Broodje kipkorn",
+                  "price": 2.85
+                }
+              ]
+            },
+            {
+              "items": [
+                {
+                  "name": "Broodje kroket",
+                  "price": 2.9
+                },
+                {
+                  "name": "Broodje Kwekkeboom kroket",
+                  "price": 3
+                }
+              ]
+            },
+            {
+              "items": [
+                {
+                  "name": "Broodje mexicano",
+                  "price": 3.2
+                },
+                {
+                  "name": "Broodje satekroket",
+                  "price": 2.9
+                }
+              ]
+            },
+            {
+              "items": [
+                {
+                  "name": "Broodje viandel",
+                  "price": 3.1
+                }
+              ]
+            },
+            {
+              "items": [
+                {
+                  "name": "Broodje warm vlees",
+                  "price": 5.4
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "saus",
+      "title": "Saus",
+      "subtitle": "Kies uit onze lekkere sausjes",
+      "image": "img/mayo.jpg",
+      "nav": null,
+      "sections": [
+        {
+          "title": "Saus",
+          "wide": true,
+          "rows": [
+            {
+              "items": [
+                {
+                  "name": "Appelmoes",
+                  "price": 0.7
+                }
+              ]
+            },
+            {
+              "items": [
+                {
+                  "name": "Beker chillisaus",
+                  "price": 1
+                }
+              ]
+            },
+            {
+              "items": [
+                {
+                  "name": "Beker mayo klein",
+                  "price": 1
+                },
+                {
+                  "name": "Beker mayo groot",
+                  "price": 1.5
+                }
+              ]
+            },
+            {
+              "items": [
+                {
+                  "name": "Beker curry klein",
+                  "price": 1.1
+                },
+                {
+                  "name": "Beker curry groot",
+                  "price": 1.7
+                }
+              ]
+            },
+            {
+              "items": [
+                {
+                  "name": "Beker joppiesaus klein",
+                  "price": 1.1
+                },
+                {
+                  "name": "Beker joppiesaus groot",
+                  "price": 1.7
+                }
+              ]
+            },
+            {
+              "items": [
+                {
+                  "name": "Beker juin klein",
+                  "price": 1.4
+                },
+                {
+                  "name": "Beker juin groot",
+                  "price": 1.85
+                }
+              ]
+            },
+            {
+              "items": [
+                {
+                  "name": "Beker knoflook klein",
+                  "price": 1.1
+                },
+                {
+                  "name": "Beker knoflook groot",
+                  "price": 1.7
+                }
+              ]
+            },
+            {
+              "items": [
+                {
+                  "name": "Beker mix klein",
+                  "price": 1.4
+                },
+                {
+                  "name": "Beker mix groot",
+                  "price": 1.85
+                }
+              ]
+            },
+            {
+              "items": [
+                {
+                  "name": "Beker picalili klein",
+                  "price": 1.1
+                },
+                {
+                  "name": "Beker picalili groot",
+                  "price": 1.7
+                }
+              ]
+            },
+            {
+              "items": [
+                {
+                  "name": "Beker chillisaus klein",
+                  "price": 1
+                },
+                {
+                  "name": "Beker chillisaus groot",
+                  "price": 1.5
+                }
+              ]
+            },
+            {
+              "items": [
+                {
+                  "name": "Beker satesaus klein",
+                  "price": 2
+                },
+                {
+                  "name": "Beker satesaus middel",
+                  "price": 2.5
+                },
+                {
+                  "name": "Beker satesaus groot",
+                  "price": 3
+                }
+              ]
+            },
+            {
+              "items": [
+                {
+                  "name": "Beker speciaal klein",
+                  "price": 1.1
+                },
+                {
+                  "name": "Beker speciaal groot",
+                  "price": 1.7
+                }
+              ]
+            },
+            {
+              "items": [
+                {
+                  "name": "Beker stoofvlees klein",
+                  "price": 2.5
+                },
+                {
+                  "name": "Beker stoofvlees middel",
+                  "price": 3
+                },
+                {
+                  "name": "Beker stoofvlees groot",
+                  "price": 3.5
+                }
+              ]
+            },
+            {
+              "items": [
+                {
+                  "name": "Beker tartaar saus klein",
+                  "price": 1.1
+                },
+                {
+                  "name": "Beker tartaar saus groot",
+                  "price": 1.7
+                }
+              ]
+            },
+            {
+              "items": [
+                {
+                  "name": "Beker tomatenketchup klein",
+                  "price": 1.1
+                },
+                {
+                  "name": "Beker tomatenketchup groot",
+                  "price": 1.7
+                }
+              ]
+            },
+            {
+              "items": [
+                {
+                  "name": "Beker ui",
+                  "price": 1.3
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "menus",
+      "title": "Menu's",
+      "subtitle": "Genoeg keuze uit onze verschillende menu's",
+      "image": "img/friet.png",
+      "nav": null,
+      "sections": [
+        {
+          "title": "Menu's",
+          "wide": true,
+          "rows": [
+            {
+              "items": [
+                {
+                  "name": "Menuutje Den Bergh",
+                  "price": 11.5
+                },
+                {
+                  "name": "Zalm menu speciaal",
+                  "price": 15
+                }
+              ]
+            },
+            {
+              "items": [
+                {
+                  "name": "Biefstuk",
+                  "price": 15.5
+                }
+              ]
+            },
+            {
+              "items": [
+                {
+                  "name": "Kipschnitzel menu",
+                  "price": 11.5
+                },
+                {
+                  "name": "Halve haan menu",
+                  "price": 12
+                }
+              ]
+            },
+            {
+              "items": [
+                {
+                  "name": "Hamburger speciaal menu",
+                  "price": 11.5
+                },
+                {
+                  "name": "Kindermenu",
+                  "price": 6.9
+                }
+              ]
+            },
+            {
+              "items": [
+                {
+                  "name": "Gyros menu",
+                  "price": 11.5
+                },
+                {
+                  "name": "Loempia menu",
+                  "price": 11
+                }
+              ]
+            },
+            {
+              "items": [
+                {
+                  "name": "Sate menu",
+                  "price": 11
+                },
+                {
+                  "name": "Shoarma menu",
+                  "price": 11.5
+                }
+              ]
+            },
+            {
+              "items": [
+                {
+                  "name": "Spare-ribs menu",
+                  "price": 12.9
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chinees",
+      "title": "Chinees menu",
+      "subtitle": "Overheerlijke keuzes uit ons Chinees menu!",
+      "image": "img/ajampangang.jpg",
+      "nav": null,
+      "sections": [
+        {
+          "title": "Chinees menu",
+          "wide": true,
+          "rows": [
+            {
+              "items": [
+                {
+                  "name": "Ajam pangang",
+                  "price": 10.5
+                }
+              ],
+              "description": "Gebraden kip met pikante saus"
+            },
+            {
+              "items": [
+                {
+                  "name": "Babi pangang",
+                  "price": 10.5
+                }
+              ],
+              "description": "Vlees met babi pangang saus"
+            },
+            {
+              "items": [
+                {
+                  "name": "Bami bakje",
+                  "price": 5.2
+                },
+                {
+                  "name": "Bami goreng",
+                  "price": 10
+                }
+              ],
+              "description": "Gebakken ei met 3 stokjes saté"
+            },
+            {
+              "items": [
+                {
+                  "name": "Foe yong hai",
+                  "price": 10.5
+                }
+              ],
+              "description": "Omelet met groente en vlees"
+            },
+            {
+              "items": [
+                {
+                  "name": "Kip kerrie",
+                  "price": 10.5
+                },
+                {
+                  "name": "Kip ketjap",
+                  "price": 10.5
+                },
+                {
+                  "name": "Kip pikant",
+                  "price": 10.5
+                },
+                {
+                  "name": "Kip chili",
+                  "price": 10.5
+                }
+              ],
+              "description": "Kip, paprika, ui en chili saus"
+            },
+            {
+              "items": [
+                {
+                  "name": "Nasi bakje",
+                  "price": 5.2
+                },
+                {
+                  "name": "Nasi goreng",
+                  "price": 10
+                }
+              ],
+              "description": "Gebakken ei met 3 stokjes saté"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sla",
+      "title": "Salades",
+      "subtitle": "Toch liever gezond? Wij hebben heerlijke salades",
+      "image": "img/Huzarensalade.jpg",
+      "nav": null,
+      "sections": [
+        {
+          "title": "Salades",
+          "wide": true,
+          "rows": [
+            {
+              "items": [
+                {
+                  "name": "Huzaren salade groot",
+                  "price": 4.7
+                },
+                {
+                  "name": "Huzaren salade klein",
+                  "price": 3.7
+                }
+              ]
+            },
+            {
+              "items": [
+                {
+                  "name": "Kip salade",
+                  "price": 4.7
+                }
+              ]
+            },
+            {
+              "items": [
+                {
+                  "name": "Tonijn salade",
+                  "price": 5.7
+                }
+              ]
+            },
+            {
+              "items": [
+                {
+                  "name": "Zalm salade",
+                  "price": 5.2
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "drinken",
+      "title": "Drinken",
+      "subtitle": "Natuurlijk ook een lekker drankje!",
+      "image": "img/cola.png",
+      "nav": "Drinken",
+      "sections": [
+        {
+          "title": "Drinken",
+          "wide": false,
+          "rows": [
+            {
+              "items": [
+                {
+                  "name": "AA-Drink",
+                  "price": 2.7
+                },
+                {
+                  "name": "Appelsap",
+                  "price": 2.5
+                }
+              ]
+            },
+            {
+              "items": [
+                {
+                  "name": "Casis",
+                  "price": 2.5
+                }
+              ]
+            },
+            {
+              "items": [
+                {
+                  "name": "Cola",
+                  "price": 2.5
+                },
+                {
+                  "name": "Cola Light",
+                  "price": 2.5
+                },
+                {
+                  "name": "Cola Zero",
+                  "price": 2.5
+                }
+              ]
+            },
+            {
+              "items": [
+                {
+                  "name": "Friste",
+                  "price": 2.6
+                }
+              ]
+            },
+            {
+              "items": [
+                {
+                  "name": "Fuzetea green flesje",
+                  "price": 2.7
+                },
+                {
+                  "name": "Fuzetea mango flesje",
+                  "price": 2.7
+                },
+                {
+                  "name": "Fuzetea peach flesje",
+                  "price": 2.7
+                },
+                {
+                  "name": "Fuzetea sparkling flesje",
+                  "price": 2.7
+                }
+              ]
+            },
+            {
+              "items": [
+                {
+                  "name": "IJsthee",
+                  "price": 2.5
+                },
+                {
+                  "name": "IJsthee green",
+                  "price": 2.5
+                }
+              ]
+            },
+            {
+              "items": [
+                {
+                  "name": "Koffie",
+                  "price": 2
+                },
+                {
+                  "name": "Thee",
+                  "price": 2
+                }
+              ]
+            },
+            {
+              "items": [
+                {
+                  "name": "Redbull",
+                  "price": 3
+                }
+              ]
+            },
+            {
+              "items": [
+                {
+                  "name": "Sinas",
+                  "price": 2.5
+                }
+              ]
+            },
+            {
+              "items": [
+                {
+                  "name": "Sprite",
+                  "price": 2.5
+                }
+              ]
+            },
+            {
+              "items": [
+                {
+                  "name": "Sinasappelsap",
+                  "price": 2.5
+                }
+              ]
+            },
+            {
+              "items": [
+                {
+                  "name": "Spa blauw",
+                  "price": 2.5
+                },
+                {
+                  "name": "Spa rood",
+                  "price": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Bier",
+          "wide": false,
+          "rows": [
+            {
+              "items": [
+                {
+                  "name": "Amstel bier",
+                  "price": 2.7
+                }
+              ]
+            },
+            {
+              "items": [
+                {
+                  "name": "Jupiler bier",
+                  "price": 2.9
+                }
+              ]
+            },
+            {
+              "items": [
+                {
+                  "name": "Dommelsch",
+                  "price": 2.7
+                }
+              ]
+            },
+            {
+              "items": [
+                {
+                  "name": "Heineken",
+                  "price": 2.9
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ijs",
+      "title": "IJs",
+      "subtitle": "Zin in een lekker ijsje?!",
+      "image": "img/reuzebeker.jpg",
+      "nav": "ijs",
+      "sections": [
+        {
+          "title": "ijs",
+          "wide": false,
+          "rows": [
+            {
+              "items": [
+                {
+                  "name": "Kinderijsje",
+                  "price": 1.5
+                }
+              ]
+            },
+            {
+              "items": [
+                {
+                  "name": "Reuzebeker",
+                  "price": 2.6
+                }
+              ]
+            },
+            {
+              "items": [
+                {
+                  "name": "Oubliehoorn",
+                  "price": 2.35
+                }
+              ]
+            },
+            {
+              "items": [
+                {
+                  "name": "Funny face ijs",
+                  "price": 2.2
+                }
+              ]
+            },
+            {
+              "items": [
+                {
+                  "name": "kids dream",
+                  "price": 2.5
+                },
+                {
+                  "name": "Blue monster",
+                  "price": 2.5
+                },
+                {
+                  "name": "unicorn glitter",
+                  "price": 2.5
+                }
+              ]
+            },
+            {
+              "items": [
+                {
+                  "name": "Sundae bueno",
+                  "price": 2.5
+                },
+                {
+                  "name": "Sundae Mango-Passie",
+                  "price": 2.5
+                },
+                {
+                  "name": "Sundae Koffie",
+                  "price": 2.5
+                },
+                {
+                  "name": "Sundae Rood Fruit",
+                  "price": 2.5
+                }
+              ]
+            },
+            {
+              "items": [
+                {
+                  "name": "Ijsbeker",
+                  "price": 3.5
+                }
+              ]
+            },
+            {
+              "items": [
+                {
+                  "name": "Sorbets",
+                  "price": 5
+                },
+                {
+                  "name": "Sorbet aardbei",
+                  "price": 3.75
+                },
+                {
+                  "name": "Sorbet kersen",
+                  "price": 3.75
+                }
+              ]
+            },
+            {
+              "items": [
+                {
+                  "name": "Ijswafel",
+                  "price": 1.8
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Milkshakes",
+          "wide": false,
+          "rows": [
+            {
+              "items": [
+                {
+                  "name": "Aardbei klein",
+                  "price": 2.85
+                },
+                {
+                  "name": "Aardbei normaal",
+                  "price": 3.35
+                },
+                {
+                  "name": "Aardbei groot",
+                  "price": 3.95
+                }
+              ]
+            },
+            {
+              "items": [
+                {
+                  "name": "Banaan klein",
+                  "price": 2.85
+                },
+                {
+                  "name": "Banaan normaal",
+                  "price": 3.35
+                },
+                {
+                  "name": "Banaan groot",
+                  "price": 3.95
+                }
+              ]
+            },
+            {
+              "items": [
+                {
+                  "name": "Vanille klein",
+                  "price": 2.85
+                },
+                {
+                  "name": "Vanille normaal",
+                  "price": 3.35
+                },
+                {
+                  "name": "Vanille groot",
+                  "price": 3.95
+                }
+              ]
+            },
+            {
+              "items": [
+                {
+                  "name": "Chocolade klein",
+                  "price": 2.85
+                },
+                {
+                  "name": "Chocolade normaal",
+                  "price": 3.35
+                },
+                {
+                  "name": "Chocolade groot",
+                  "price": 3.95
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Toppings",
+          "wide": false,
+          "rows": [
+            {
+              "items": [
+                {
+                  "name": "Discodip",
+                  "price": 0.5
+                }
+              ]
+            },
+            {
+              "items": [
+                {
+                  "name": "Nootjes",
+                  "price": 0.5
+                }
+              ]
+            },
+            {
+              "items": [
+                {
+                  "name": "Chocolade",
+                  "price": 0.5
+                }
+              ]
+            },
+            {
+              "items": [
+                {
+                  "name": "Slagroom",
+                  "price": 0.5
+                }
+              ]
+            },
+            {
+              "items": [
+                {
+                  "name": "Blue monster",
+                  "price": 0.5
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sushi",
+      "title": "Sushi",
+      "subtitle": "Onze sushi wordt vers gemaakt terwijl u wacht!",
+      "image": "img/sushi1.jpg",
+      "nav": "Sushi",
+      "sections": [
+        {
+          "title": "Actie!",
+          "wide": false,
+          "rows": [
+            {
+              "items": [
+                {
+                  "name": "Actie 1",
+                  "price": 28
+                }
+              ],
+              "description": "44 stuks: 4x nigiri zalm, 4x tonijn, 4x tamago, 8x komkommer maki, 8x tonijn maki, 8x zalm maki, 4x California maki en 4x Tokyo maki"
+            },
+            {
+              "items": [
+                {
+                  "name": "Actie 2",
+                  "price": 25
+                }
+              ],
+              "description": "32 stuks en 2 stuks handrollen: 4x komkommer maki, 4x krabstick maki, 4x zalm maki, 4x tonijn maki, 8x Tokyo maki, 4x California maki, 4x spicy tuna maki, 1x zalm handrol en 1x California handrol"
+            },
+            {
+              "items": [
+                {
+                  "name": "Actie 3",
+                  "price": 9.8
+                }
+              ],
+              "description": "Zalm menu 15 stuks: 8x zalm maki, 3x nigiri zalm en 4x grote zalm maki"
+            },
+            {
+              "items": [
+                {
+                  "name": "Actie 4",
+                  "price": 11
+                }
+              ],
+              "description": "Tonijn menu 15 stuks: 8x tonijn maki, 3x nigiri tonijn en 4x spicy tuna maki"
+            }
+          ]
+        },
+        {
+          "title": "Gunkan",
+          "wide": false,
+          "rows": [
+            {
+              "items": [
+                {
+                  "name": "Gunkan tobiko",
+                  "price": 1.6
+                }
+              ],
+              "description": "Vliegviskuit, per stuk"
+            },
+            {
+              "items": [
+                {
+                  "name": "Gunkan ikura",
+                  "price": 2.2
+                }
+              ],
+              "description": "Zalmkaviaar, per stuk"
+            },
+            {
+              "items": [
+                {
+                  "name": "Gunkan tuna tartaar",
+                  "price": 2.5
+                }
+              ],
+              "description": "Tonijn, per stuk"
+            },
+            {
+              "items": [
+                {
+                  "name": "Gunkan chuka",
+                  "price": 1.7
+                }
+              ],
+              "description": "Japanse zeewier en mayonaise, per stuk"
+            },
+            {
+              "items": [
+                {
+                  "name": "Gunkan maïs",
+                  "price": 1.6
+                }
+              ],
+              "description": "Per stuk"
+            }
+          ]
+        },
+        {
+          "title": "Uramaki",
+          "wide": false,
+          "rows": [
+            {
+              "items": [
+                {
+                  "name": "California roll",
+                  "price": 8.5
+                }
+              ],
+              "description": "8 stuks. Avocado, komkommer, krabstick, Japanse mayonaise en masago"
+            },
+            {
+              "items": [
+                {
+                  "name": "Wasabi roll",
+                  "price": 8.5
+                }
+              ],
+              "description": "8 stuks. Avocado, komkommer, tonijn, japanse mayonaise en masago"
+            },
+            {
+              "items": [
+                {
+                  "name": "Sake mango roll",
+                  "price": 8.5
+                }
+              ],
+              "description": "8 stuks. Avocado, mango, zalm, Japanse mayonaise en salmon furikake"
+            },
+            {
+              "items": [
+                {
+                  "name": "Tokyo roll",
+                  "price": 9
+                }
+              ],
+              "description": "8 stuks. Avocado, komkommer, zalm, tonijn, Japanse mayonaise en masago"
+            },
+            {
+              "items": [
+                {
+                  "name": "Dragon roll",
+                  "price": 11.5
+                }
+              ],
+              "description": "8 stuks. Avocado, gefrituurde garnaal, spicy saus en Japanse mayonaise"
+            },
+            {
+              "items": [
+                {
+                  "name": "Crispy ebi roll",
+                  "price": 11
+                }
+              ],
+              "description": "8 stuks. Gefrituurde garnaal, avocado, komkommer, Japanse mayonaise en masago"
+            },
+            {
+              "items": [
+                {
+                  "name": "Spicy tuna roll",
+                  "price": 9
+                }
+              ],
+              "description": "8 stuks. Avocado, komkommer, tonijn en chili peper"
+            },
+            {
+              "items": [
+                {
+                  "name": "Vegetarian roll",
+                  "price": 8.5
+                }
+              ],
+              "description": "8 stuks. Japanse tofu, zeewier, avocado en komkommer"
+            },
+            {
+              "items": [
+                {
+                  "name": "Uramaki tori maki",
+                  "price": 10.5
+                }
+              ],
+              "description": "8 stuks. Avocado, komkommer, gegrilde kip, sesam en spicy saus"
+            },
+            {
+              "items": [
+                {
+                  "name": "Uramaki beef roll",
+                  "price": 11
+                }
+              ],
+              "description": "8 stuks. Avocado, komkommer, gegrilde beef, hete peper poeder en spicy saus"
+            }
+          ]
+        },
+        {
+          "title": "Maki",
+          "wide": false,
+          "rows": [
+            {
+              "items": [
+                {
+                  "name": "Maki zalm",
+                  "price": 3.8
+                }
+              ],
+              "description": "8 stuks"
+            },
+            {
+              "items": [
+                {
+                  "name": "Maki tonijn",
+                  "price": 4.2
+                }
+              ],
+              "description": "8 stuks"
+            },
+            {
+              "items": [
+                {
+                  "name": "Maki komkommer",
+                  "price": 3.5
+                }
+              ],
+              "description": "8 stuks"
+            },
+            {
+              "items": [
+                {
+                  "name": "Maki krabstick",
+                  "price": 3.5
+                }
+              ],
+              "description": "8 stuks"
+            },
+            {
+              "items": [
+                {
+                  "name": "Maki avocado",
+                  "price": 3.5
+                }
+              ],
+              "description": "8 stuks"
+            },
+            {
+              "items": [
+                {
+                  "name": "Maki tamago",
+                  "price": 3.5
+                }
+              ],
+              "description": "8 stuks"
+            },
+            {
+              "items": [
+                {
+                  "name": "Maki zeewier",
+                  "price": 3.5
+                }
+              ],
+              "description": "8 stuks"
+            },
+            {
+              "items": [
+                {
+                  "name": "Maki oshinko",
+                  "price": 3.5
+                }
+              ],
+              "description": "8 stuks"
+            },
+            {
+              "items": [
+                {
+                  "name": "Maki futo",
+                  "price": 11
+                }
+              ],
+              "description": "8 stuks met komkommer, krabstick, omelet, oshinko, masago en Japanse mayonaise"
+            }
+          ]
+        },
+        {
+          "title": "Nigiri",
+          "wide": true,
+          "rows": [
+            {
+              "items": [
+                {
+                  "name": "Nigiri zalm",
+                  "price": 1.7
+                }
+              ],
+              "description": "Per stuk"
+            },
+            {
+              "items": [
+                {
+                  "name": "Nigiri tonijn",
+                  "price": 1.9
+                }
+              ],
+              "description": "Per stuk"
+            },
+            {
+              "items": [
+                {
+                  "name": "Nigiri zeebaars",
+                  "price": 1.7
+                }
+              ],
+              "description": "Per stuk"
+            },
+            {
+              "items": [
+                {
+                  "name": "Nigiri unagi",
+                  "price": 2.5
+                }
+              ],
+              "description": "Paling, per stuk"
+            },
+            {
+              "items": [
+                {
+                  "name": "Nigiri ebi",
+                  "price": 1.6
+                }
+              ],
+              "description": "Garnaal, per stuk"
+            },
+            {
+              "items": [
+                {
+                  "name": "Nigiri krabstick",
+                  "price": 1.6
+                }
+              ],
+              "description": "Per stuk"
+            },
+            {
+              "items": [
+                {
+                  "name": "Nigiri avocado",
+                  "price": 1.6
+                }
+              ],
+              "description": "Per stuk"
+            },
+            {
+              "items": [
+                {
+                  "name": "Nigiri tamago",
+                  "price": 1.4
+                }
+              ],
+              "description": "Omelet, per stuk"
+            },
+            {
+              "items": [
+                {
+                  "name": "Nigiri tofu",
+                  "price": 1.4
+                }
+              ],
+              "description": "Per stuk"
+            },
+            {
+              "items": [
+                {
+                  "name": "Nigiri tako",
+                  "price": 1.7
+                }
+              ],
+              "description": "Octopus, per stuk"
+            },
+            {
+              "items": [
+                {
+                  "name": "Nigiri ama ebi",
+                  "price": 1.7
+                }
+              ],
+              "description": "Zoete garnaal, per stuk"
+            },
+            {
+              "items": [
+                {
+                  "name": "Nigiri ika",
+                  "price": 1.7
+                }
+              ],
+              "description": "Inktvis, per stuk"
+            },
+            {
+              "items": [
+                {
+                  "name": "Nigiri flambé",
+                  "price": 8
+                }
+              ],
+              "description": "5x zalm, 1x tonijn, 1x ebi en 1x zeebaars"
+            }
+          ]
+        },
+        {
+          "title": "Temaki hand roll",
+          "wide": false,
+          "rows": [
+            {
+              "items": [
+                {
+                  "name": "California hand roll",
+                  "price": 3
+                }
+              ],
+              "description": "Krabstick, tobiko, komkommer en avocado"
+            },
+            {
+              "items": [
+                {
+                  "name": "Sake hand roll",
+                  "price": 3.2
+                }
+              ],
+              "description": "Zalm, komkommer en avocado"
+            },
+            {
+              "items": [
+                {
+                  "name": "Maguro hand roll",
+                  "price": 3.5
+                }
+              ],
+              "description": "Tonijn, komkommer en avocado"
+            },
+            {
+              "items": [
+                {
+                  "name": "Unagi hand roll",
+                  "price": 4
+                }
+              ],
+              "description": "Paling, sesam en komkommer"
+            },
+            {
+              "items": [
+                {
+                  "name": "Vegetarian hand roll",
+                  "price": 3
+                }
+              ],
+              "description": "Komkommer, chuka, avocado en tofu"
+            }
+          ]
+        },
+        {
+          "title": "Sashimi",
+          "wide": false,
+          "rows": [
+            {
+              "items": [
+                {
+                  "name": "Maguro sashimi",
+                  "price": 6.5
+                }
+              ],
+              "description": "5 stuks tonijn sashimi"
+            },
+            {
+              "items": [
+                {
+                  "name": "Sake sashimi",
+                  "price": 6
+                }
+              ],
+              "description": "5 stuks zalm sashimi"
+            }
+          ]
+        },
+        {
+          "title": "Maki box",
+          "wide": false,
+          "rows": [
+            {
+              "items": [
+                {
+                  "name": "Maki mix box",
+                  "price": 16.5
+                }
+              ],
+              "description": "40 stuks: 8x komkommer, 8x krabstick, 8x avocado, 8x zalm en 8x tonijn"
+            },
+            {
+              "items": [
+                {
+                  "name": "Uramaki mix box",
+                  "price": 17
+                }
+              ],
+              "description": "16 stuks: 4x California roll, 4x wasabi roll, 4x sake mango roll en 4x crispy ebi roll"
+            }
+          ]
+        },
+        {
+          "title": "Mix menu's",
+          "wide": false,
+          "rows": [
+            {
+              "items": [
+                {
+                  "name": "Sushi mix menu",
+                  "price": 32
+                }
+              ],
+              "description": "44 stuks: 4x zalm nigiri, 4x tonijn nigiri, 4x ebi nigiri, 4x tamago nigiri, 4x tobiko nigiri, 4x zeewier, 4x kappa maki, 4x kani maki, 4x sake maki, 4x tonijn maki en 4x California maki"
+            },
+            {
+              "items": [
+                {
+                  "name": "Vegetarian sushi mix menu",
+                  "price": 12.5
+                }
+              ],
+              "description": "16 stuks: 2x tofu nigiri, 2x omelet nigiri, 2x zeewier gunkan, 2x maïs gunkan, 4x kappa maki, 4x oshinko maki"
+            },
+            {
+              "items": [
+                {
+                  "name": "Mix menu combi menu",
+                  "price": 14.5
+                }
+              ],
+              "description": "16 stuks: 2x zalm nigiri, 2x tonijn nigiri, 2x garnaal nigiri, 4x komkommer maki en 4x zalm maki"
+            },
+            {
+              "items": [
+                {
+                  "name": "Mix menu sake-maguro menu",
+                  "price": 12.8
+                }
+              ],
+              "description": "8 stuks: 4x zalm nigiri 4x tonijn"
+            }
+          ]
+        },
+        {
+          "title": "Bijgerechten",
+          "wide": false,
+          "rows": [
+            {
+              "items": [
+                {
+                  "name": "Chuka wakame",
+                  "price": 4.5
+                }
+              ]
+            },
+            {
+              "items": [
+                {
+                  "name": "Edamame",
+                  "price": 4.7
+                }
+              ]
+            },
+            {
+              "items": [
+                {
+                  "name": "Ebi fry",
+                  "price": 4.8
+                }
+              ],
+              "description": "5 stuks, gefrituurde garnaal"
+            },
+            {
+              "items": [
+                {
+                  "name": "Gyoza",
+                  "price": 4.8
+                }
+              ],
+              "description": "5 stuks, Japanse kip dumpling"
+            },
+            {
+              "items": [
+                {
+                  "name": "4 season roll",
+                  "price": 3.5
+                }
+              ],
+              "description": "8 stuks"
+            },
+            {
+              "items": [
+                {
+                  "name": "Seafood deli",
+                  "price": 4.5
+                }
+              ],
+              "description": "5 stuks"
+            },
+            {
+              "items": [
+                {
+                  "name": "Siu mai chicken",
+                  "price": 4.5
+                }
+              ],
+              "description": "6 stuks"
+            },
+            {
+              "items": [
+                {
+                  "name": "Grilled salmon bowl",
+                  "price": 9.5
+                }
+              ],
+              "description": "Keuze uit: Rijst of Bami"
+            },
+            {
+              "items": [
+                {
+                  "name": "Grilled salmon",
+                  "price": 7
+                }
+              ],
+              "description": "2 stokjes"
+            }
+          ]
+        }
+      ],
+      "callout": {
+        "text": "Sushi thuis laten bezorgen? bestel op",
+        "linkText": "Thuisbezorgd.nl",
+        "url": "https://www.thuisbezorgd.nl/menu/cafetaria-den-bergh"
+      }
+    }
+  ]
+}
